@@ -63,7 +63,6 @@ ls -l /usr/local/bin/claude
 
 - Owning skill: `/charly-coder:claude-code` — the native-install and relocation
   reference
-- Sibling AI CLIs: `/charly-coder:codex`, `/charly-coder:gemini`
-- Bundled by: `/charly-hermes:hermes-full-layer`, `/charly-hermes:hermes`
+- Sibling AI CLIs: `/charly-coder:codex`
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella
